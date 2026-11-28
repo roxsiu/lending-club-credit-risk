@@ -1,6 +1,6 @@
 # Predicción de Riesgo de Crédito — Lending Club
 
-Construir un modelo de clasificación para predecir si un solicitante de préstamo incumplirá su pago, minimizando el riesgo financiero por falsos positivos (clientes que el modelo predice que pagarán pero no lo hacen)
+Se trata de un modelo de clasificación para predecir si un solicitante de préstamo incumplirá su pago, minimizando el riesgo financiero por falsos positivos (clientes que el modelo predice que pagarán pero no lo hacen)
 
 ## Dataset
 
